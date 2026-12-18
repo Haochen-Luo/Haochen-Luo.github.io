@@ -62,7 +62,7 @@ h1{font:600 clamp(44px,6.4vw,72px)/1.02 var(--serif);letter-spacing:-.025em;marg
 
 .portrait{position:relative;justify-self:end;width:100%;max-width:380px}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(0,20,50,.45)}
-.portrait figcaption{position:absolute;left:14px;bottom:14px;padding:6px 11px;border-radius:4px;background:rgba(0,33,71,.88);color:#f3f1ea;font:500 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.portrait figcaption{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);padding:6px 11px;border-radius:4px;background:rgba(0,33,71,.88);color:#f3f1ea;font:500 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}
 
 /* Venue strip */
 .venues ul{list-style:none;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-block:1px solid var(--line)}
@@ -82,6 +82,7 @@ h2{font:600 clamp(28px,3.2vw,36px)/1.15 var(--serif);letter-spacing:-.015em;marg
 .thumb:hover img{transform:scale(1.025)}
 .thumb.bleed{padding:0;background:#f8f7f2}
 .thumb.bleed img{object-fit:contain}
+.thumb.dark{background:#141414;border-color:#141414}
 p{text-wrap:pretty}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .tag{display:inline-block;padding:3px 9px;border-radius:4px;background:var(--accent);color:#f5f3ec;font:600 12px/1.4 var(--sans);letter-spacing:.02em}
